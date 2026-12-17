@@ -12,90 +12,158 @@
     "ss-digipro": {
       tag: "Social & Content",
       meta: "Client Servicing Executive · S.S. Digipro, Kolkata · Jan 2026 – Jul 2026",
-      title: "Central Referral Hospital (Manipal Group)",
-      lead: "Managed client servicing and digital communication for Central Referral Hospital, aligning monthly content calendars, creatives, AI-assisted content, and performance reporting.",
+      title: "CRH Manipal & Sukino Continuum Care",
+      lead: "End-to-end content strategy, copywriting, calendars, video briefs, and monthly KPI reporting across two healthcare brands.",
+      images: [
+        { src: "assets/work-crh.jpg", alt: "Central Referral Hospital social reels grid" },
+        { src: "assets/work-sukino.jpg", alt: "Sukino Continuum Care social feed grid" },
+      ],
       kpis: [
-        { value: "Manipal Group", label: "Hospital account" },
-        { value: "AI + Briefs", label: "Content & creative flow" },
-        { value: "Monthly KPIs", label: "Client performance reports" },
+        { value: "2 Brands", label: "CRH Manipal & Sukino" },
+        { value: "Reels + Feed", label: "Video & creative briefs" },
+        { value: "Monthly KPIs", label: "Analytics & reporting" },
       ],
       problem:
-        "Healthcare communication demands clinical accuracy alongside clear, empathetic patient-facing messaging across an unbroken monthly publishing schedule.",
+        "Healthcare brands need clinical clarity paired with warm patient storytelling on a consistent monthly calendar.",
       insight:
-        "Combining structured content calendars with AI-assisted drafting and monthly engagement reviews keeps creative output consistent while grounding campaign decisions in audience behaviour.",
+        "Dedicated video briefs for CRH reels and awareness series for Sukino turn medical services into approachable human stories.",
       strategy: [
-        "Managed client servicing and day-to-day digital communication for Central Referral Hospital (Manipal Group).",
-        "Coordinated monthly social media content calendars, creative requirements, and AI-assisted content development.",
-        "Reviewed monthly social media performance and translated engagement insights into structured client reports guiding campaign and brand communication decisions.",
+        "Owned monthly content calendars, ideation, and copywriting for CRH & Sukino.",
+        "Planned video briefs for patient recovery reels & doctor wellness campaigns.",
+        "Delivered monthly analytics decks guiding creatives and AI-assisted workflows.",
       ],
       learnings:
-        "Integrating AI-assisted workflows into disciplined editorial calendars freed bandwidth for deeper monthly analytics and clearer client communication.",
+        "Pairing AI-assisted production with consistent creative direction kept healthcare messaging both accurate and engaging.",
+    },
+    "canva-creatives": {
+      tag: "Social & Content",
+      meta: "Social Media Creatives · Designed on Canva",
+      title: "Instagram Posts, Flyers & Brand Posters",
+      lead: "Campaign creatives and social formats designed on Canva across FMCG, building materials, skincare, F&B, and adaptive apparel.",
+      images: [
+        {
+          src: "assets/work-canva-creatives.jpg",
+          alt: "Canva social creatives for Cadbury, Max Cement, Solis Serum, Crust Corner, Zyenika, and OneTon",
+        },
+      ],
+      kpis: [
+        { value: "6+ Brands", label: "FMCG, F&B, skincare & cement" },
+        { value: "Canva Suite", label: "Posts, flyers & posters" },
+        { value: "Bilingual", label: "English & Assamese creatives" },
+      ],
+      problem:
+        "Different consumer categories require distinct tone, typography, and hooks to stand out cleanly in fast social feeds.",
+      insight:
+        "Tailoring layout hierarchy and story framing per brand builds instant recognition from emotional long-distance copy to bold product promos.",
+      strategy: [
+        "Cadbury ('Share a Bite'), OneTon Sushi & Crust Corner consumer hook posts.",
+        "Max Cement Ambubachi Mela '24 festival banner & Assamese Max Power Plus poster.",
+        "Solis Serum product launch creative & Zyenika '#everybodymatters' founder spotlight.",
+      ],
+      learnings:
+        "Rapid iteration in Canva paired with brand-specific visual hooks translates diverse briefs cleanly into scroll-stopping posts.",
+    },
+    "firki-redesign": {
+      tag: "Brand & Strategy",
+      meta: "E-Commerce & Sales Intern · FIRKI by Sweta Agarwal · Aug 2024 – Sep 2024",
+      title: "Firki Official Website Redesign Ideation",
+      lead: "Homepage UX redesign concepts, category grid architecture, and Friendship's Day promotional campaign flow alongside store operations.",
+      images: [
+        {
+          src: "assets/work-firki-redesign.jpg",
+          alt: "Firki homepage blocks, category grid concepts, and Friendship's Day banner ideation",
+        },
+      ],
+      kpis: [
+        { value: "3 UX Blocks", label: "Header, carousel & category grid" },
+        { value: "Zara-Inspired", label: "Sleek editorial layout" },
+        { value: "First-Buy Flow", label: "Campaign & popup banner" },
+      ],
+      problem:
+        "The online storefront needed cleaner navigation, stronger mobile discovery, and editorial product presentation without losing brand identity.",
+      insight:
+        "Large imagery with minimal typography, simplified right-aligned links, and 2x2 / 3x2 category grids reduce friction from landing to checkout.",
+      strategy: [
+        "Block 1: Left-aligned logo, right navigation links, mobile hamburger menu & search bar.",
+        "Block 2: Full-width collection carousel with subtle hover zoom & 2x2 / 3x2 category grids.",
+        "Campaign popup & Friendship's Day sale banner flow paired with catalogue management.",
+      ],
+      learnings:
+        "Combining live e-commerce listing work with UX ideation bridged merchandising accuracy and storefront conversion design.",
     },
     "brandcom-pr": {
       tag: "PR & Outreach",
       meta: "PR Executive Intern · BrandCom PR, Bengaluru · Mar 2025 – Apr 2025",
       title: "Higher-Ed Media Relations & Outreach",
-      lead: "Supported media relations, competitor research, and targeted journalist outreach for IIM Bangalore, TAPMI, JAGSOM, and Ryan Group.",
+      lead: "Media relations, beat research, and journalist outreach for IIM Bangalore, TAPMI, JAGSOM, and Ryan Group.",
+      images: [],
       kpis: [
         { value: "4 Institutions", label: "IIMB, TAPMI, JAGSOM, Ryan" },
-        { value: "Lusha & Skribe", label: "Targeted media outreach" },
-        { value: "3 Outlets", label: "Earned coverage secured" },
+        { value: "Lusha & Skribe", label: "Journalist outreach stack" },
+        { value: "3 Outlets", label: "Earned media placements" },
       ],
       problem:
-        "Leading management institutes and school networks require sustained editorial visibility and differentiated positioning in a crowded education media cycle.",
+        "Education brands compete fiercely for share of voice in national and trade media.",
       insight:
-        "Beat-specific journalist research and tailored press angles outperform generic mass outreach when pitching education and institutional stories.",
+        "Tailored beat mapping and concise press pitches outperform generic distribution.",
       strategy: [
-        "Conducted competitor research and supported communications across IIM Bangalore, TAPMI, JAGSOM, and Ryan Group.",
-        "Executed targeted journalist outreach workflows using Lusha and Skribe.",
-        "Contributed press releases and newsletters to support pitch cycles and stakeholder updates.",
+        "Competitor research & media monitoring across 4 institutional accounts.",
+        "Targeted journalist outreach via Lusha & Skribe.",
+        "Drafted press releases and newsletters securing coverage in Brainfeed, Shreyas WebMedia & Responsible Us.",
       ],
       learnings:
-        "Secured editorial coverage in Brainfeed Magazine, Shreyas WebMedia Solutions, and Responsible Us through disciplined beat mapping and concise press writing.",
+        "Structured journalist lists and tight story angles drove faster responses and earned placements.",
     },
     "source-sync": {
       tag: "Brand & Strategy",
-      meta: "Marketing & Business Development Intern · Source Sync Solutions, Bengaluru · Nov 2025 – Jan 2026",
+      meta: "Marketing & BD Intern · Source Sync Solutions, Bengaluru · Nov 2025 – Jan 2026",
       title: "DACH Region Manufacturing Analysis",
-      lead: "Combined client communication, content planning, and campaign coordination with market analysis of India-based manufacturing units in the DACH region.",
+      lead: "Cross-border market research on India-based manufacturing units in the DACH region paired with content & BD coordination.",
+      images: [],
       kpis: [
-        { value: "DACH Region", label: "Cross-border market study" },
-        { value: "German A1", label: "Regional language basis" },
-        { value: "B2B & Content", label: "Campaign & BD alignment" },
+        { value: "DACH Region", label: "Manufacturing market study" },
+        { value: "German A1", label: "Regional foundation" },
+        { value: "B2B + Content", label: "Campaign & BD sync" },
       ],
       problem:
-        "Supporting cross-border business development required clearer market intelligence on how India-based manufacturing units operate and compete across the DACH region.",
+        "Cross-border B2B outreach needed sharper intelligence on manufacturing presence in DACH markets.",
       insight:
-        "Pairing regional market trend analysis directly with content planning ensures outreach and campaign coordination reflect real industry context.",
+        "Linking industry research directly to content planning keeps BD pitches grounded in real market trends.",
       strategy: [
-        "Contributed to market analysis of India-based manufacturing units in the DACH region, tracking relevant market trends.",
-        "Supported ongoing client communication and business development coordination.",
-        "Assisted with content planning and campaign coordination across marketing and BD workstreams.",
+        "Tracked India-based manufacturing units and trends across the DACH region.",
+        "Supported ongoing client communication and BD coordination.",
+        "Aligned content planning with active business development campaigns.",
       ],
       learnings:
-        "Connecting primary market research directly to campaign planning strengthened both B2B stakeholder communication and regional analysis.",
+        "Grounding content strategy in market intelligence strengthened cross-border stakeholder outreach.",
     },
     "max-cement": {
       tag: "Brand & Strategy",
-      meta: "Branding & Marketing Intern · Max Cement (Green Valley Pvt. Ltd.), Kolkata · May 2024 – Sep 2024",
-      title: "Assam Partner & Leadership Activations",
-      lead: "Coordinated ideation, stakeholder engagement, and event logistics for channel-partner networking and leadership programmes across Assam alongside branding assets.",
+      meta: "Branding & Marketing Intern · Max Cement (Green Valley Pvt. Ltd.) · May 2024 – Sep 2024",
+      title: "Assam Partner Events, Quiz & Leadership",
+      lead: "Northeast office cluster mapping, Guwahati school quiz competition flow, 3-day leadership training schedules, and corporate creatives.",
+      images: [
+        {
+          src: "assets/work-max-events.jpg",
+          alt: "Max Cement Assam sales map, competition event flow, and 3-day leadership schedule",
+        },
+      ],
       kpis: [
-        { value: "Assam", label: "Regional event logistics" },
-        { value: "Partner Events", label: "Networking & leadership" },
-        { value: "Brand Assets", label: "Campaign & corp creatives" },
+        { value: "NE Cluster Map", label: "Guwahati & Assam zones" },
+        { value: "100+ Schools", label: "Bilingual quiz event plan" },
+        { value: "3-Day Program", label: "Channel & leader schedule" },
       ],
       problem:
-        "Strengthening channel-partner alignment across regional markets requires cohesive corporate branding backed by reliable on-ground event coordination.",
+        "Regional partner events and youth engagements across Assam required structured venue clustering, clear run-of-show rules, and unified branding.",
       insight:
-        "Channel partners and leadership cohorts respond strongest when stakeholder outreach, logistics, and visual campaign creatives reinforce one consistent brand narrative.",
+        "Mapping Guwahati-adjacent zonal offices cuts logistics friction while standardized KBC-format rounds and structured leadership days keep engagement high.",
       strategy: [
-        "Coordinated ideation and execution for channel-partner networking and leadership/training programmes.",
-        "Managed stakeholder engagement and on-ground event logistics across Assam.",
-        "Developed branding assets and campaign creatives supporting corporate communication and marketing initiatives.",
+        "Mapped Assam, Meghalaya & NE area/zonal offices to cluster networking touchpoints.",
+        "Planned 4-stage bilingual (English & Assamese) quiz targeting 100–120 Guwahati schools.",
+        "Scheduled Day 0–2 leadership retreats alongside Max Cement branding & Ambubachi creatives.",
       ],
       learnings:
-        "Pairing hands-on regional logistics with visual brand asset creation delivered cohesive corporate communication across partner touchpoints.",
+        "Connecting geographic clustering, run-of-show planning, and localized creatives delivered seamless regional execution.",
     },
   };
 
@@ -104,16 +172,56 @@
       tone: "art-cream",
       tag: "Social & Content",
       date: "Jan – Jul 2026",
+      image: "assets/work-crh.jpg",
+      imageAlt: "Central Referral Hospital reels grid",
       org: "S.S. Digipro · Kolkata",
-      headline: "Healthcare digital communication & monthly reporting",
-      artifacts: ["Content Calendars", "AI Workflows", "Monthly KPI Decks"],
-      highlight: "Manipal Group",
-      subhighlight: "Central Referral Hospital account",
+      headline: "CRH Manipal & Sukino content strategy and creative direction",
+      artifacts: ["Content Calendars", "Video Briefs", "Monthly KPIs"],
+      highlight: "CRH & Sukino",
+      subhighlight: "End-to-end calendars, copy & briefs",
+    },
+    "canva-creatives": {
+      tone: "art-orchid",
+      tag: "Social & Content",
+      date: "Canva Portfolio",
+      image: "assets/work-canva-creatives.jpg",
+      imageAlt: "Canva Instagram posts, flyers, and posters collage",
+      org: "Multi-Brand Canva Work",
+      headline: "Social creatives for Cadbury, Max Cement, Solis & Zyenika",
+      artifacts: ["Instagram Posts", "Festival Banners", "Founder Spotlight"],
+      highlight: "6+ Brand Visuals",
+      subhighlight: "Posts, flyers & campaign posters",
+    },
+    "firki-redesign": {
+      tone: "art-sage",
+      tag: "Brand & Strategy",
+      date: "Aug – Sep 2024",
+      image: "assets/work-firki-redesign.jpg",
+      imageAlt: "Firki official website redesign ideation slides",
+      org: "FIRKI by Sweta Agarwal",
+      headline: "E-commerce homepage UX redesign & campaign banner flow",
+      artifacts: ["Header UX", "Category Grids", "Campaign Popups"],
+      highlight: "Homepage Ideation",
+      subhighlight: "Zara-inspired editorial store layout",
+    },
+    "max-cement": {
+      tone: "art-coral",
+      tag: "Brand & Strategy",
+      date: "May – Sep 2024",
+      image: "assets/work-max-events.jpg",
+      imageAlt: "Max Cement Assam cluster map, quiz flow, and leadership schedule",
+      org: "Max Cement (Green Valley Pvt. Ltd.)",
+      headline: "Assam office clusters, school quiz & 3-day leadership events",
+      artifacts: ["NE Cluster Map", "100+ School Quiz", "Day 0–2 Schedule"],
+      highlight: "Assam Activations",
+      subhighlight: "Networking, youth quiz & training",
     },
     "brandcom-pr": {
       tone: "art-orchid",
       tag: "PR & Outreach",
       date: "Mar – Apr 2025",
+      image: null,
+      imageAlt: "",
       org: "BrandCom PR · Bengaluru",
       headline: "Higher-education media relations & press outreach",
       artifacts: ["Lusha & Skribe", "Press Releases", "Newsletters"],
@@ -124,21 +232,13 @@
       tone: "art-sage",
       tag: "Brand & Strategy",
       date: "Nov 2025 – Jan 2026",
+      image: null,
+      imageAlt: "",
       org: "Source Sync Solutions · Bengaluru",
       headline: "DACH manufacturing analysis & campaign alignment",
       artifacts: ["DACH Market Study", "Content Planning", "B2B Coordination"],
       highlight: "DACH Region",
       subhighlight: "India-based manufacturing units analysis",
-    },
-    "max-cement": {
-      tone: "art-coral",
-      tag: "Brand & Strategy",
-      date: "May – Sep 2024",
-      org: "Max Cement (Green Valley Pvt. Ltd.)",
-      headline: "Channel-partner activations & corporate brand creatives",
-      artifacts: ["Assam Logistics", "Leadership Events", "Brand Creatives"],
-      highlight: "Assam Activations",
-      subhighlight: "Channel-partner & leadership programmes",
     },
   };
 
@@ -212,6 +312,8 @@
   const stageFrame = document.getElementById("active-case-stage");
   const stageTag = document.getElementById("stage-tag");
   const stageDate = document.getElementById("stage-date");
+  const stageVisual = document.getElementById("stage-visual");
+  const stageImage = document.getElementById("stage-image");
   const stageOrg = document.getElementById("stage-org");
   const stageHeadline = document.getElementById("stage-headline");
   const stageArtifacts = document.getElementById("stage-artifacts");
@@ -229,6 +331,16 @@
 
     stageFrame.classList.remove("art-cream", "art-orchid", "art-sage", "art-coral");
     stageFrame.classList.add(meta.tone);
+
+    if (stageVisual && stageImage) {
+      if (meta.image) {
+        stageImage.src = meta.image;
+        stageImage.alt = meta.imageAlt || "";
+        stageVisual.hidden = false;
+      } else {
+        stageVisual.hidden = true;
+      }
+    }
 
     if (stageTag) stageTag.textContent = meta.tag;
     if (stageDate) stageDate.textContent = meta.date;
@@ -258,11 +370,11 @@
 
   function moveIndicator(tab) {
     if (!filterBar || !filterIndicator || !tab) return;
-    const barRect = filterBar.getBoundingClientRect();
-    const tabRect = tab.getBoundingClientRect();
-    const offsetX = tabRect.left - barRect.left - 4;
-    filterIndicator.style.width = `${tabRect.width}px`;
-    filterIndicator.style.transform = `translateX(${offsetX}px)`;
+    const offsetX = tab.offsetLeft;
+    const offsetY = tab.offsetTop;
+    filterIndicator.style.width = `${tab.offsetWidth}px`;
+    filterIndicator.style.height = `${tab.offsetHeight}px`;
+    filterIndicator.style.transform = `translate3d(${offsetX}px, ${offsetY}px, 0)`;
   }
 
   function activateTab(tab) {
@@ -318,12 +430,17 @@
 
   const initialActiveTab = filterTabs.find((t) => t.classList.contains("is-active")) || filterTabs[0];
   if (initialActiveTab) {
-    moveIndicator(initialActiveTab);
-    document.fonts?.ready?.then(() => moveIndicator(filterTabs.find((t) => t.classList.contains("is-active")) || initialActiveTab));
-    window.addEventListener("resize", () => {
-      const active = filterTabs.find((t) => t.classList.contains("is-active"));
+    const syncActiveIndicator = () => {
+      const active = filterTabs.find((t) => t.classList.contains("is-active")) || initialActiveTab;
       if (active) moveIndicator(active);
-    });
+    };
+
+    syncActiveIndicator();
+    document.fonts?.ready?.then(syncActiveIndicator);
+    window.addEventListener("resize", syncActiveIndicator);
+    if ("ResizeObserver" in window && filterBar) {
+      new ResizeObserver(syncActiveIndicator).observe(filterBar);
+    }
   }
 
   // --------------------------------------------------------------------------
@@ -391,8 +508,37 @@
 
   const caseDialog = document.getElementById("case-dialog");
   const resumeDialog = document.getElementById("resume-dialog");
+  const mobileNavDialog = document.getElementById("mobile-nav-dialog");
+  const mobileNavOpenBtn = document.getElementById("mobile-nav-open");
   setupDialog(caseDialog);
   setupDialog(resumeDialog);
+  setupDialog(mobileNavDialog);
+
+  if (mobileNavDialog && mobileNavOpenBtn) {
+    mobileNavOpenBtn.addEventListener("click", () => {
+      mobileNavDialog.removeAttribute("data-closing");
+      mobileNavDialog.showModal();
+      mobileNavOpenBtn.setAttribute("aria-expanded", "true");
+    });
+
+    mobileNavDialog.addEventListener("close", () => {
+      mobileNavDialog.removeAttribute("data-closing");
+      mobileNavOpenBtn.setAttribute("aria-expanded", "false");
+    });
+
+    mobileNavDialog.querySelectorAll("[data-mobile-nav-link]").forEach((link) => {
+      link.addEventListener("click", () => {
+        closeTopLayer(mobileNavDialog);
+      });
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 760 && mobileNavDialog.open) {
+        mobileNavDialog.removeAttribute("data-closing");
+        mobileNavDialog.close();
+      }
+    });
+  }
 
   document.querySelectorAll("[data-close-dialog]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -407,6 +553,11 @@
       const data = CASE_STUDIES[id];
       if (!data || !caseDialog) return;
 
+      if (mobileNavDialog?.open) {
+        mobileNavDialog.removeAttribute("data-closing");
+        mobileNavDialog.close();
+      }
+
       document.getElementById("case-dialog-tag").textContent = data.tag;
       document.getElementById("case-dialog-meta").textContent = data.meta;
       document.getElementById("case-dialog-title").textContent = data.title;
@@ -414,6 +565,28 @@
       document.getElementById("case-dialog-problem").textContent = data.problem;
       document.getElementById("case-dialog-insight").textContent = data.insight;
       document.getElementById("case-dialog-learnings").textContent = data.learnings;
+
+      const mediaBox = document.getElementById("case-dialog-media");
+      const mediaImg1 = document.getElementById("case-dialog-img");
+      const mediaImg2 = document.getElementById("case-dialog-img-2");
+      if (mediaBox && mediaImg1 && mediaImg2) {
+        const imgs = data.images || [];
+        if (imgs.length > 0) {
+          mediaImg1.src = imgs[0].src;
+          mediaImg1.alt = imgs[0].alt || data.title;
+          if (imgs[1]) {
+            mediaImg2.src = imgs[1].src;
+            mediaImg2.alt = imgs[1].alt || data.title;
+            mediaImg2.hidden = false;
+          } else {
+            mediaImg2.hidden = true;
+          }
+          mediaBox.classList.toggle("is-dual", Boolean(imgs[1]));
+          mediaBox.hidden = false;
+        } else {
+          mediaBox.hidden = true;
+        }
+      }
 
       const kpisContainer = document.getElementById("case-dialog-kpis");
       kpisContainer.replaceChildren(
@@ -446,6 +619,10 @@
   document.querySelectorAll("[data-open-resume]").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (!resumeDialog) return;
+      if (mobileNavDialog?.open) {
+        mobileNavDialog.removeAttribute("data-closing");
+        mobileNavDialog.close();
+      }
       resumeDialog.removeAttribute("data-closing");
       resumeDialog.showModal();
     });
